@@ -1,0 +1,422 @@
+
+
+@font-face {
+  font-family: 'GillSans';
+  src: url('fonts/GillSans.woff2') format('woff2');
+}
+
+
+
+/*Container*/
+.container {
+	height: 700px;
+	width: 492px;
+	border-style: solid;
+	border-width: 4px;
+	border-color: black;
+	margin: auto;
+	position: relative;
+	overflow: hidden;
+}
+
+
+/***************************LEFT SIDE********************************/
+
+
+.left-composition {
+	width: 222px;
+	height: 449px;
+	border-bottom: 8px solid #000;
+	box-sizing: border-box;
+	animation-name: left_container;
+	animation-duration:1s;
+
+
+}
+
+
+.blue-square {
+	height: 112px;
+	width: 107px;
+	background-color: #0d3eaf;
+	border-right: 8px solid #000;
+	border-bottom: 8px solid #000;
+	position: absolute;
+	box-sizing: border-box;
+	animation-name: blue_square;
+	animation-duration: 2s;
+}
+
+.white-square {
+	height: 112px;
+	width: 115px;
+	position: absolute;
+	background-color: #fff;
+	border-bottom: 8px solid #000;
+	margin-left:107px;
+	box-sizing: border-box;
+}
+
+
+.container2 {
+	width:163px;
+	height:337px;
+	margin-top: 112px;
+	margin-left: 59px;
+	position: absolute;
+	box-sizing: border-box;
+
+}
+
+
+.vertical-red-rectangle {
+	width: 48px;
+	height: 249px;
+	position: absolute;
+	background-color: #e32121;
+	border-right: 8px solid #000;
+	border-bottom: 8px solid #000;
+	border-left: 8px solid #000;
+	box-sizing: border-box;
+	animation-name: Red_White;
+	animation-duration: 3s;
+}
+
+
+.white-bellow-red {
+	width: 48px;
+	height: 82px;
+	position: absolute;
+	background-color: #fff;
+	border-right: 8px solid #000;
+	border-left: 8px solid #000;
+	box-sizing: border-box;
+	margin-top: 249px;
+	animation-name: Red_White;
+	animation-duration: 3s;
+
+}
+
+.yellow-rectangle {
+	width: 115px;
+	height: 65px;
+	background-color:  #ffec60;
+	margin-left: 48px;
+	margin-top: 92px;
+	border-top: 8px solid #000;
+	border-bottom: 8px solid #000;
+	box-sizing: border-box;
+	animation-name: left_yellow;
+	animation-duration: 2s;
+}
+
+
+
+/***************************RIGHT SIDE********************************/
+
+
+.right-container{
+	width: 270px;
+	height: 700px;
+	posiiton: absolute;
+	border-left: 8px solid #000;
+}
+
+.left-right-container {
+	width: 48px;
+	height:700px;
+	background-color: white;
+	posiiton: relative;
+	border-right: 8px solid #000;
+	box-sizing: border-box;
+	animation-name: slide_up;
+	animation-duration: 2.5s;
+}
+
+.yellow-top{
+	width: 48px;
+	height: 149px;
+	position: relative;
+	background-color: #ffec60;
+	border-bottom: 8px solid #000;
+	box-sizing: border-box;
+	border-right: 8px solid #000;
+}
+
+.blue-middle{
+	width: 48px;
+	height: 186px;
+	position: relative;
+	background-color: #ffec60;
+	border-bottom: 8px solid #000;
+	border-top: 8px solid #000;
+	border-right: 8px solid #000;
+	box-sizing: border-box;
+	background-color: #0d3eaf;
+	margin-top: 216px;
+
+}
+
+
+.red-bottom{
+	width: 48px;
+	height: 149px;
+	position: relative;
+	background-color: #ffec60;
+	border-bottom: 8px solid #000;
+	box-sizing: border-box;
+	background-color: #e32121;
+	allign: bottom;
+	border-right: 8px solid #000;
+
+}
+
+.right-right-container{
+	width: 222px;
+	height: 700px;
+	position: relative;
+}
+
+
+
+.red-text-block{
+	width: 100%;
+	height: 129px;
+	position: relative;
+	background-color: #e32121;
+	border-top: 8px solid #000;
+	border-bottom: 8px solid #000;
+	box-sizing: border-box;
+	align-items: center;
+	justify-content: center;
+	padding: 15px 47px 38px 25px;
+	text-align: left;
+	font-size: 10px;
+	color: #fff;
+	margin-top:243px;
+	font-family: 'GillSans';
+	animation-name: red_title;
+	animation-duration: 2.5s;
+}
+
+.white-square-stack {
+	width:112px;
+	height:68px;
+	border-bottom: 8px solid #000;
+	box-sizing: border-box;
+	animation-name: whitestack_slidein;
+	animation-duration: 2s;
+
+}
+.white-square-stack2 {
+	width:112px;
+	height:78px;
+	border-bottom: 8px solid #000;
+	box-sizing: border-box;
+	animation-name: whitestack_slidein;
+	animation-duration: 1s;
+}
+.white-square-stack3 {
+	width:112px;
+	height:52px;
+	box-sizing: border-box;
+	animation-name: whitestack_slidein;
+	animation-duration: .5s;
+}
+
+
+.blue-white-container{
+	width:58px;
+	height:198px;
+}
+
+.vertical-white-top-blue{
+	width: 58px;
+	height: 146px;
+	position: absolute;
+	background-color: #fff;
+	border-bottom: 8px solid #000;
+	border-left: 8px solid #000;
+	border-right: 8px solid #000;
+	box-sizing: border-box;
+	animation-name: vertical_whiteandblue;
+	animation-duration:3s;
+
+}
+
+
+.blue-square-below-white {
+	width: 58px;
+	height: 52px;
+	position: absolute;
+	background-color: #0d3eaf;
+	border-left: 8px solid #000;
+	border-right: 8px solid #000;
+	box-sizing: border-box;
+	margin-top: 146px;
+	animation-name: vertical_whiteandblue;
+	animation-duration: 2.5s;
+}
+
+.yellow-rectangle-right {
+	width: 222px;
+	height: 129px;
+	position: absolute;
+	background-color: #ffec60;
+	border-top: 8px solid #000;
+	box-sizing: border-box;
+	margin-top: 198px;
+	animation-name: slide_in_left_yellow;
+	animation-duration: 2.5s;
+
+}
+
+.CDCHESTER {
+	margin-left: 50px;
+	padding-top: 90px;
+	position: absolute;
+	font-family: Gillsans;
+	letter-spacing: 2px;
+	animation-name: text_opacity;
+	animation-duration: 3s;
+}
+
+.FirstEdition{
+	position: absolute;
+  	width: min-content; /* Forces "First" and "Edition" to stack */
+  	text-align: right;  /* Aligns the right edges of "First" and "Edition" */
+  	color: #e32121;
+  	font-family: 'GillSans';
+  	margin-top: 630px;
+  	margin-left: 135px;
+  	letter-spacing: 2px;
+  	animation-name: text_opacity;
+	animation-duration: 3s;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/***************************Animations********************************/
+
+
+/*text animation*/
+@keyframes text_opacity {
+	0% { opacity: 0 }
+	60% { opacity: 0 }
+ 	100% {opacity: 100}
+}
+
+
+
+
+/*Left Side*/
+
+@keyframes left_yellow {
+	0% { transform: translateX(-300px); }
+ 	100% {transform: translateX(0px);}
+}
+
+@keyframes Red_White {
+	0% { transform: translateX(-300px); }
+ 	100% {transform: translateX(0px);}
+}
+
+@keyframes left_container {
+	0% { transform: translateX(-300px); }
+ 	100% {transform: translateX(0px);}
+}
+
+@keyframes blue_square {
+	0% { transform: translateX(-300px); }
+ 	100% {transform: translateX(0px);}
+}
+
+
+
+/*Middle and Right Side*/
+
+@keyframes slide_up {
+	0% { transform: translateY(700px); }
+ 	100% {transform: translateY(0px);}
+}
+
+@keyframes slide_in_left_yellow {
+	0% { transform: translatex(300px); }
+ 	100% {transform: translatex(0px);}
+}
+
+@keyframes whitestack_slidein {
+	0% { transform: translatex(300px); }
+ 	100% {transform: translatex(0px);}
+}
+
+@keyframes vertical_whiteandblue {
+	0% { transform: translatex(300px); }
+ 	100% {transform: translatex(0px);}
+}
+
+@keyframes red_title {
+	0% { transform: translatex(700px); }
+ 	100% {transform: translatex(0px);}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*Columns Layout*/
+.two-column-layout {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	text-align: right;
+	margin-left: auto;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
